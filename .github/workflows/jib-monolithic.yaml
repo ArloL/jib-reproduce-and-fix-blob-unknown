@@ -78,6 +78,8 @@ jobs:
         RUN: ${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.variant }}-${{ matrix.attempt }}
       run: |
         echo "name=ghcr.io/${REPOSITORY,,}-repro/${RUN}" >> "${GITHUB_OUTPUT}"
+    - name: Setup Maven wrapper
+      uses: ArloL/setup-maven-wrapper@fd611b34066da1ff3c0d844963190cfd3394feba # v2612.0.104
     - name: Build and push image with patched Jib
       working-directory: demo
       env:
