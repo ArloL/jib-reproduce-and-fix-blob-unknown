@@ -68,7 +68,7 @@ jobs:
       run: |
         echo "name=ghcr.io/${REPOSITORY,,}-repro/${RUN}" >> "${GITHUB_OUTPUT}"
     - name: Setup Maven wrapper
-      uses: ArloL/setup-maven-wrapper@6b1ac2032c8eb1ea483cd5df974ff5aad0c7915a # v2612.0.111
+      uses: ArloL/setup-maven-wrapper@e5e7ee5b76f2cc4e066fc9290d0d62136a3432a7 # v2612.0.112
     - name: Build and push image
       working-directory: demo
       env:
